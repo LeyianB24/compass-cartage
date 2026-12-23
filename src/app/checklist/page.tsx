@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Interactive Moving Checklist & Timeline | Compass Cartage",
     description: "Stay organized and stress-free with our step-by-step moving countdown.",
-    url: "https://www.compasscartage.com/checklist",
+    url: "https://compasscartage.ca/checklist",
   },
 };
 

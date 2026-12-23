@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Instant Moving Cost Calculator | Compass Cartage",
     description: "Get real-time binding estimates with zero hidden fees.",
-    url: "https://www.compasscartage.com/calculator",
+    url: "https://compasscartage.ca/calculator",
   },
 };
 

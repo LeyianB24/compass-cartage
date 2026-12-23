@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Compass Cartage | Edmonton Moving Services",
     description: "Reach our local dispatch team for moving estimates, schedule confirmations, or questions.",
-    url: "https://www.compasscartage.com/contact",
+    url: "https://compasscartage.ca/contact",
   },
 };
 

@@ -245,7 +245,7 @@ export async function POST(req: NextRequest) {
               <table cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
                 <tr>
                   <td style="vertical-align: middle; width: 60px; padding-right: 14px;">
-                    <img src="https://compass-cartage.vercel.app/logos/logo%20Compass%20Cartage.png" alt="Compass Cartage" width="56" height="31" style="display: block; border-radius: 4px; object-fit: contain;" />
+                    <img src="https://compasscartage.ca/logos/logo%20Compass%20Cartage.png" alt="Compass Cartage" width="56" height="31" style="display: block; border-radius: 4px; object-fit: contain;" />
                   </td>
                   <td style="vertical-align: middle;">
                     <h1 style="color: #c5a880; margin: 0; font-size: 18px; letter-spacing: 0.05em; text-transform: uppercase;">Compass Cartage</h1>
@@ -286,7 +286,7 @@ export async function POST(req: NextRequest) {
               <table cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
                 <tr>
                   <td style="vertical-align: middle; width: 60px; padding-right: 14px;">
-                    <img src="https://compass-cartage.vercel.app/logos/logo%20Compass%20Cartage.png" alt="Compass Cartage" width="56" height="31" style="display: block; border-radius: 4px; object-fit: contain;" />
+                    <img src="https://compasscartage.ca/logos/logo%20Compass%20Cartage.png" alt="Compass Cartage" width="56" height="31" style="display: block; border-radius: 4px; object-fit: contain;" />
                   </td>
                   <td style="vertical-align: middle;">
                     <h1 style="color: #c5a880; margin: 0; font-size: 18px; letter-spacing: 0.05em; text-transform: uppercase;">Compass Cartage</h1>

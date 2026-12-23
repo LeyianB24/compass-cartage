@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Moving Day Gallery | Compass Cartage",
     description: "Real crews, real homes, real care.",
-    url: "https://www.compasscartage.com/gallery",
+    url: "https://compasscartage.ca/gallery",
   },
 };
 

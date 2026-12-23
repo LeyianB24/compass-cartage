@@ -3,7 +3,7 @@ import { MetadataRoute } from "next";
 import { SERVICE_DETAILS } from "@/lib/serviceDetails";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.compasscartage.com";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://compasscartage.ca";
   const now = new Date();
 
   // Core static marketing and tool pages

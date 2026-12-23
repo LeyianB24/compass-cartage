@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title: "Moving Services | Compass Cartage",
     description:
       "Whether it's a studio apartment or a full office floor, we scope every job carefully and on your schedule.",
-    url: "https://www.compasscartage.com/services",
+    url: "https://compasscartage.ca/services",
   },
 };
 

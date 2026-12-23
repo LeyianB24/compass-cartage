@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Service Area | Compass Cartage",
     description: `Based locally and moving families and businesses across ${BUSINESS.serviceAreaShort || "our region"}.`,
-    url: "https://www.compasscartage.com/service-area",
+    url: "https://compasscartage.ca/service-area",
   },
 };
 

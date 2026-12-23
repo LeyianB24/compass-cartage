@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Interactive Inventory & Packing Planner | Compass Cartage",
     description: "Scope your move room-by-room for an accurate quote.",
-    url: "https://www.compasscartage.com/inventory",
+    url: "https://compasscartage.ca/inventory",
   },
 };
 

@@ -496,7 +496,7 @@ export default function QuotePdf({ data }: { data: QuotePdfData }) {
             {BUSINESS.name} &bull; {BUSINESS.tagline}
           </Text>
           <Text style={styles.footerContact}>
-            Phone: {BUSINESS.phone} &bull; Email: {BUSINESS.email} &bull; Web: compass-cartage.vercel.app
+            Phone: {BUSINESS.phone} &bull; Email: {BUSINESS.email} &bull; Web: https://compasscartage.ca
           </Text>
           <Text style={styles.footerPage}>
             Page 1 of 1

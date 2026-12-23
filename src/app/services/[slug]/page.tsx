@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: service.metaTitle,
       description: service.metaDescription,
-      url: `https://www.compasscartage.com/services/${service.slug}`,
+      url: `https://compasscartage.ca/services/${service.slug}`,
     },
   };
 }
