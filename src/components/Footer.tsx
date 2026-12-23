@@ -196,9 +196,10 @@ export default function Footer() {
           <p className="flex items-center gap-1">
             <span>Site built by</span>
             <a
-              href="https://www.bezalel.website/"
+              href="https://bezalel-tech.com/"
               target="_blank"
               rel="noopener noreferrer"
+              title="Bezalel Technologies | Global Software Engineering & Infrastructure"
               className="font-medium text-gold-soft transition-colors duration-200 hover:text-white dark:hover:text-gold-soft focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-gold rounded-xs"
             >
               Bezalel Technologies
