@@ -14,6 +14,16 @@
       "service": "compass-cartage"
     }
   ],
+  "routes": [
+    {
+      "pattern": "compasscartage.ca",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.compasscartage.ca",
+      "custom_domain": true
+    }
+  ],
   "images": {
     "binding": "IMAGES"
   }
