@@ -5,6 +5,7 @@ import { BUSINESS } from "@/lib/constants";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy-policy" },
   title: "Privacy Policy | Compass Cartage",
   description: "How Compass Cartage handles and protects your personal moving information under Canadian privacy law.",
 };

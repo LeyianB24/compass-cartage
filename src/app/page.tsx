@@ -16,6 +16,7 @@ import { Navigation } from "lucide-react";
 import { SERVICES } from "@/lib/constants";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: "Edmonton Movers — One Dedicated Crew, Upfront Pricing | Compass Cartage",
   description:
     "Professional residential, commercial, and storage moving solutions across Edmonton & Alberta with upfront quotes and zero hidden fees.",

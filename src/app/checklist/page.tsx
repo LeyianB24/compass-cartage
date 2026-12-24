@@ -6,6 +6,7 @@ import CallToAction from "@/components/CallToAction";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/checklist" },
   title: "Interactive Moving Checklist & Timeline",
   description:
     "Free 8-week interactive moving checklist and timeline to plan your home or office relocation step by step.",

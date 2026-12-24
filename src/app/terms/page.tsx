@@ -5,6 +5,7 @@ import { BUSINESS } from "@/lib/constants";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/terms" },
   title: "Terms of Service | Compass Cartage",
   description: "Moving agreement terms, quotes, cancellation policies, and liability guidelines for Compass Cartage.",
 };

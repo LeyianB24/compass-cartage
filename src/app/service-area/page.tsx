@@ -9,6 +9,7 @@ import { DETAILED_COVERAGE_ZONES, BUSINESS } from "@/lib/constants";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/service-area" },
   title: "Service Area & Coverage Map",
   description: `Explore cities, counties, and postal regions served by ${BUSINESS.name || "Compass Cartage"}. Professional local and long-distance moving solutions.`,
   openGraph: {

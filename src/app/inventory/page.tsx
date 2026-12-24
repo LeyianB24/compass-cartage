@@ -6,6 +6,7 @@ import CallToAction from "@/components/CallToAction";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/inventory" },
   title: "Interactive Inventory & Packing Planner",
   description:
     "Build a room-by-room moving inventory to calculate total volume, estimated weight, packing box counts, and exact truck capacity.",

@@ -7,6 +7,7 @@ import { SERVICES } from "@/lib/constants";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/services" },
   title: "Services",
   description:
     "Comprehensive moving solutions including local residential moves, long-distance relocations, full-service packing, secure storage, and commercial office moves.",

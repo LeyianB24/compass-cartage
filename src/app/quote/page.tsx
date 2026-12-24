@@ -8,6 +8,7 @@ import { IMAGES } from "@/lib/images";
 import { Phone, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/quote" },
   title: "Get a Free Quote | Compass Cartage",
   description: "Request a free, no-obligation moving quote from Compass Cartage.",
 };

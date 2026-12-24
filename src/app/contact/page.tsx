@@ -9,6 +9,7 @@ import { BUSINESS } from "@/lib/constants";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact Us | Compass Cartage Edmonton",
   description:
     "Get in touch with Compass Cartage. Direct dispatch phone, email, operating hours, and general moving inquiries across Edmonton and Alberta.",

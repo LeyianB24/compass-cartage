@@ -6,6 +6,7 @@ import CallToAction from "@/components/CallToAction";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/gallery" },
   title: "Moving Day Gallery & Project Showcase",
   description:
     "Explore real photos of Compass Cartage moving crews, packing preparations, fleet trucks, and heavy item transports.",

@@ -6,6 +6,7 @@ import CallToAction from "@/components/CallToAction";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/calculator" },
   title: "Instant Moving Cost Calculator",
   description:
     "Calculate instant moving cost estimates, crew requirements, and truck sizing for local and long-distance moves in Edmonton and Alberta.",

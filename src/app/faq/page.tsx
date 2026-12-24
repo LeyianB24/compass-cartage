@@ -6,6 +6,7 @@ import CallToAction from "@/components/CallToAction";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/faq" },
   title: "Frequently Asked Questions",
   description:
     "Find answers to common moving questions about pricing, insurance coverage, packing services, elevator access, and short-notice relocations.",

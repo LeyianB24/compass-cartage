@@ -7,6 +7,7 @@ import { BUSINESS } from "@/lib/constants";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: "About | Compass Cartage",
   description: "Meet the team behind Compass Cartage.",
 };
